@@ -1,0 +1,12 @@
+Solve this LeetCode problem.
+
+Requirements:
+- Return ONLY Java code
+- Use LeetCode class Solution format
+- No comments, no explanations, no markdown
+- Optimize for accepted submission
+- Avoid TLE
+- Handle all edge cases
+
+Problem:
+{problem_text}

@@ -1,0 +1,13 @@
+Solve this HackerRank problem.
+
+Requirements:
+- Return ONLY Python code
+- No markdown, no explanations
+- Match HackerRank stdin/stdout expectations
+- Preserve any function signature if provided in the prompt
+- Optimize for accepted submission
+- Avoid TLE
+- Handle edge cases
+
+Problem:
+{problem_text}
